@@ -1,0 +1,250 @@
+[17-Jul-2025 10:13:09 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\health\predict_api.php on line 24
+[17-Jul-2025 10:13:09 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\health\predict_api.php on line 29
+[17-Jul-2025 10:13:10 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\health\predict_api.php:103
+Stack trace:
+#0 C:\xampp\htdocs\health\predict_api.php(103): mysqli_stmt->bind_param('iisiiisidd', 1, '20', 'Male', '20', '120', '200', '255', 'Never Smoked', '1', 0.4, 0.0, 0.0)
+#1 {main}
+  thrown in C:\xampp\htdocs\health\predict_api.php on line 103
+[17-Jul-2025 10:20:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\health\predict_api.php on line 24
+[17-Jul-2025 10:20:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\health\predict_api.php on line 29
+[17-Jul-2025 10:20:28 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\health\predict_api.php:103
+Stack trace:
+#0 C:\xampp\htdocs\health\predict_api.php(103): mysqli_stmt->bind_param('iisiiisidd', 1, '50', 'Male', '50', '120', '122', '60', 'Never Smoked', '0', 0.4, 0.0, 0.2)
+#1 {main}
+  thrown in C:\xampp\htdocs\health\predict_api.php on line 103
+[17-Jul-2025 10:26:21 Europe/Berlin] Prediction saved to database for user_id: 1
+[17-Jul-2025 17:24:31 Europe/Berlin] Prediction saved to database for user_id: 1
+[05-Aug-2025 06:28:30 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:28:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:28:43 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:29:14 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:29:56 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:30:10 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:30:15 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:31:03 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:31:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:34:19 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:34:30 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:37:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:37:14 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:37:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:37:59 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:55:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:56:13 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 06:56:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\health\db_connect.php:18
+Stack trace:
+#0 C:\xampp\htdocs\health\db_connect.php(18): mysqli->__construct('localhost', 'root', '', 'health')
+#1 C:\xampp\htdocs\health\login.php(3): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\health\db_connect.php on line 18
+[05-Aug-2025 17:23:01 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[05-Aug-2025 17:23:15 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[05-Aug-2025 17:23:25 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[05-Aug-2025 17:34:11 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\health\health\predict_api.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\health\health\predict_api.php on line 116
+[05-Aug-2025 17:34:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\health\health\predict_api.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\health\health\predict_api.php on line 116
+[05-Aug-2025 17:40:10 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\health\health\predict_api.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\health\health\predict_api.php on line 116
+[06-Aug-2025 06:58:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\health\health\predict_api.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\health\health\predict_api.php on line 116
+[06-Aug-2025 07:01:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\health\health\predict_api.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\health\health\predict_api.php on line 116
+[06-Aug-2025 07:28:12 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:31:49 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:31:55 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:32:13 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:32:22 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:32:34 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:32:51 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:33:01 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:33:09 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:33:55 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 07:39:43 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[06-Aug-2025 07:39:49 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[06-Aug-2025 07:43:52 Europe/Berlin] ML API Communication Error. HTTP Code: 0 | cURL Error: Failed to connect to localhost port 5000: Connection refused | Raw Response: 
+[06-Aug-2025 07:46:53 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 20:11:22 Europe/Berlin] Prediction saved to database for user_id: 3
+[06-Aug-2025 20:31:32 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[06-Aug-2025 20:31:57 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[06-Aug-2025 20:32:23 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[06-Aug-2025 20:32:49 Europe/Berlin] Prediction saved to database for user_id: 1
+[06-Aug-2025 20:40:41 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[06-Aug-2025 20:41:16 Europe/Berlin] Prediction saved to database for user_id: 1
+[14-Aug-2025 06:05:57 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[14-Aug-2025 06:06:29 Europe/Berlin] Prediction saved to database for user_id: 1
+[23-Aug-2025 13:58:37 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[23-Aug-2025 13:59:45 Europe/Berlin] ML API Communication Error. HTTP Code: 404 | cURL Error:  | Raw Response: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+[23-Aug-2025 13:59:50 Europe/Berlin] ML API Communication Error. HTTP Code: 404 | cURL Error:  | Raw Response: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+[23-Aug-2025 13:59:57 Europe/Berlin] ML API Communication Error. HTTP Code: 404 | cURL Error:  | Raw Response: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+[23-Aug-2025 14:01:18 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 14:01:18 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:05:30 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:05:30 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:05:59 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:05:59 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:10:17 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:10:17 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:13:17 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:13:17 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:13:48 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:13:48 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:19:34 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:19:34 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:26:17 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:26:17 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:26:23 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:26:23 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:26:27 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:26:27 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:27:08 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:27:08 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:29:49 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:29:49 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[23-Aug-2025 15:35:05 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[23-Aug-2025 15:35:05 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[24-Aug-2025 05:33:56 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[24-Aug-2025 05:33:56 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[24-Aug-2025 05:34:00 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES) in C:\xampp\htdocs\health\health\db_connect.php on line 18
+[24-Aug-2025 05:34:00 Europe/Berlin] Database Connection failed: Access denied for user 'YOUR_DB_USERNAME'@'localhost' (using password: YES)
+[24-Aug-2025 05:38:33 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[24-Aug-2025 05:39:00 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:44:10 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:44:42 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:45:26 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:47:41 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:50:16 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:50:49 Europe/Berlin] ML API Communication Error. HTTP Code: 500 | cURL Error:  | Raw Response: {"message":"Prediction failed due to internal error.","success":false}
+
+[24-Aug-2025 05:56:30 Europe/Berlin] Prediction saved to database for user_id: 1
+[28-Aug-2025 15:52:09 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[28-Aug-2025 15:52:37 Europe/Berlin] Prediction saved to database for user_id: 1
+[31-Aug-2025 06:02:21 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[31-Aug-2025 06:03:44 Europe/Berlin] Prediction saved to database for user_id: 1
+[31-Aug-2025 06:04:57 Europe/Berlin] Prediction saved to database for user_id: 4
+[31-Aug-2025 17:56:31 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[31-Aug-2025 18:03:10 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[31-Aug-2025 18:03:56 Europe/Berlin] Prediction saved to database for user_id: 1
+[01-Sep-2025 08:54:40 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[01-Sep-2025 08:55:39 Europe/Berlin] Prediction saved to database for user_id: 1
+[01-Sep-2025 08:57:14 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[01-Sep-2025 08:58:06 Europe/Berlin] Prediction saved to database for user_id: 1
+[01-Sep-2025 09:00:40 Europe/Berlin] Prediction saved to database for user_id: 1
+[01-Sep-2025 12:56:32 Europe/Berlin] User logged in: sanketkakadiya222@gmail.com
+[01-Sep-2025 12:58:14 Europe/Berlin] Prediction saved to database for user_id: 1
